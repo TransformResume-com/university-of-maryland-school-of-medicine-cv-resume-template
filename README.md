@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/university-of-maryland-school-of-medicine-cv-resume-template?ref=github)
 
-![University of Maryland School of Medicine CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261b9-3775-711c-9f6a-5610d83809dd/1797061230793.webp)
+![University of Maryland School of Medicine CV Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a261b9-3775-711c-9f6a-5610d83809dd/1797154331989.webp)
 
 [Download the sample PDF](university-of-maryland-school-of-medicine-cv-resume-template.pdf)
 
