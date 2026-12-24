@@ -10,6 +10,14 @@
 
 A four-page CV for medical students and MD/PhD trainees applying to residency. Covers education, honors, memberships, employment, training, volunteering, teaching, research, publications, presentations and hobbies. Clean one-column page with underlined bold section titles and dates on the right.
 
+## Who this is for
+
+Students and graduates of University of Maryland School of Medicine (UMSOM) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+University of Maryland School of Medicine resume template, University of Maryland School of Medicine resume, University of Maryland School of Medicine CV, UMSOM resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
